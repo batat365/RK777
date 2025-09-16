@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🎰 RK777 Cassino Online 🎰</h1>
+  </header>
+
+  <div class="banner">
+    <img src="Imagens/RK777.jpg.png" alt="Cassino RK777">
+  </div>
+
+  <div class="container">
+    <!-- Previsão do tempo -->
+    <div class="weather">
+      <h2>🌦️ Previsão do Tempo</h2>
+      <div class="weather-info">
+        <img id="weatherIcon" alt="ícone do clima" />
+        <div>
+          <p id="location">Carregando localização...</p>
+          <p id="temperature"></p>
+          <p id="description"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chat com atendente -->
+    <div class="chat">
+      <h2>💬 Fale com o Atendente</h2>
+      <div class="chat-box" id="chatBox">
+      </div>
+      <div class="chat-input">
+        <input type="text" id="userInput" placeholder="Digite sua mensagem...">
+        <button onclick="sendMessage()">Enviar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Jogos -->
+  <section class="games">
+    <h2>🎲 Jogos Disponíveis</h2>
+    <div class="game-cards">
+        <div class="game" onclick="playRoulette()">
+            <img src="./Imagens/DRAGão.jpg" alt="Roleta">
+            <p>Roleta</p>
+        </div>
+        <div class="game" onclick="playJackpot()">
+            <img src="./Imagens/MACACO.jpg" alt="Jackpot">
+            <p>Jackpot</p>
+        </div>
+        <div class="game" onclick="playBlackjack()">
+            <img src="./Imagens/Tigrinho.jpg" alt="Blackjack">
+            <p>Blackjack</p>
+        </div>
+    </div>
+    <div id="gameResult"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 RK777 Cassino Online - Entretenimento garantido!</p>
+  </footer>
+
+  <script src="js/weather.js"></script>
+  <script src="js/chat.js"></script>
+  <script src="js/games.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat com Atendente</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="chatContainer">
+    <div id="chatBox"></div>
+
+    <div id="inputContainer">
+      <input type="text" id="userInput" placeholder="Digite sua mensagem..." />
+      <button onclick="sendMessage()">Enviar</button>
+    </div>
+  </div>
+
+  <script src="chat.js"></script>
+</body>
+</html>
